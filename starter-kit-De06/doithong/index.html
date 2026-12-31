@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đồi Thông Homestay - Đà Lạt</title>
+    <link rel="stylesheet" href="css/style.css"   <!-- HOAN_THIEN (Mục 4.1, 4.4): viewport, title, liên kết css/style.css -->
+  </head>
+  <body>
+    <header class="site-header">
+      <!-- doi thanh header -->
+      <div class="container header-inner">
+        <a class="logo" href="index.html">Đồi Thông Homestay</a>
+        <nav class="main-nav">
+          <!-- doi thanh nav -->
+          <ul>
+            <li><a href="index.html#phong">Phòng</a></li>
+            <li><a href="index.html#bang-gia">Bảng giá</a></li>
+            <li><a href="dat-phong.html">Đặt phòng</a></li>
+          </ul>
+        </nav>
+        <a class="btn btn-cta" href="dat-phong.html">Đặt phòng</a>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- doi thanh main -->
+      <h1>Ngủ giữa rừng thông</h1>
+      <img
+        class="banner"
+        src="images/banner.jpg"
+        alt="Ảnh giới thiệu Đồi Thông Homestay"
+        width="1200"
+        height="400"
+      />
+
+      <section id="phong">
+        <h2 class="section-title">Các phòng</h2>
+        <div class="card-list">
+          <article class="card">
+            <div class="card-img">
+              <img
+                src="images/phong-1.jpg"
+                alt="Hình giới thiệu phòng"
+                width="600"
+                height="400"
+              />
+              <span class="badge">Còn phòng</span>
+            </div>
+            <div class="card-body">
+              <h3>Phòng Gác Mây</h3>
+              <p>Gác lửng, cửa kính nhìn ra đồi thông, 2 khách.</p>
+              <div class="card-footer">
+                <span class="price">650.000đ/đêm</span>
+                <a class="btn" href="dat-phong.html">Đặt ngay</a>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-img">
+              <img src="images/phong-2.jpg" width="600" height="400" />
+              <span class="badge">Còn phòng</span>
+            </div>
+            <div class="card-body">
+              <h3>Phòng Đồi Thông</h3>
+              <p>Ban công riêng, bồn tắm gỗ, 2 khách.</p>
+              <div class="card-footer">
+                <span class="price">900.000đ/đêm</span>
+                <a class="btn" href="dat-phong.html">Đặt ngay</a>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-img">
+              <img src="images/phong-3.jpg" width="600" height="400" />
+              <span class="badge">Còn phòng</span>
+            </div>
+            <div class="card-body">
+              <h3>Nhà gỗ gia đình</h3>
+              <p>2 phòng ngủ, bếp nhỏ, sân nướng, 4–6 khách.</p>
+              <div class="card-footer">
+                <span class="price">1.500.000đ/đêm</span>
+                <a class="btn" href="dat-phong.html">Đặt ngay</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="bang-gia">
+        <!-- HOAN_THIEN (Mục 4.1, 4.2): tiêu đề "Bảng giá" và bảng -->
+        <h2 class="section-title">Bảng giá</h2>
+        <table>
+          <caption>
+            Giá phòng mỗi đêm
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">Phòng</th>
+              <th scope="col">Số khách</th>
+              <th scope="col">Giá/đêm đồng</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th>Gác Mây</th>
+              <td>2</td>
+              <td>650.000</td>
+            </tr>
+            <tr>
+              <th>Đồi thông</th>
+              <td>2</td>
+              <td>900.000</td>
+            </tr>
+            <tr>
+              <th scope="row" rowspan="2">Nhà gỗ gia đình</th>
+              <td>4</td>
+              <td></td>
+              <td>1.500.000</td>
+            </tr>
+            <tr>
+              <th></th>
+              <td>6</td>
+              <td>1.900.000</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="3">Giá gồm bữa sáng,cuối tuần cộng thêm 20%</td>
+            </tr>
+          </tfoot>
+        </table>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <!-- doi thanh footer -->
+      <div class="container footer-inner">
+        <div class="footer-col">
+          <h3>Đồi Thông Homestay</h3>
+          <p>Đồi Thông Homestay – Đường Triệu Việt Vương, Đà Lạt</p>
+          <p>
+            <a
+              href="https://www.facebook.com/doithong.demo"
+              target="blank"
+              rel="noopener"
+              >Facebook Đồi Thông Homestay</a
+            >
+          </p>
+        </div>
+        <div class="footer-col">
+          <h3>Bản tin</h3>
+          <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action, for, name -->
+          <form class="newsletter" method="post" action="dang-ky-tin.html">
+            <label for="">Nhận ưu đãi qua email</label>
+            <input type="email" id="email-tin" placeholder="email@vidu.com" />
+            <button type="submit">Đăng ký</button>
+          </form>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

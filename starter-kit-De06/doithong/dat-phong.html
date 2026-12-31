@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đặt phòng – Đồi Thông Homestay</title>
+    <!-- HOAN_THIEN (Mục 4.1, 4.4): viewport, liên kết css/style.css -->
+    <link rel="stylesheet" href="css/style.css" 
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="index.html">Đồi Thông Homestay</a>
+        <nav class="main-nav">
+          <ul>
+            <li><a href="index.html#phong">Phòng</a></li>
+            <li><a href="index.html#bang-gia">Bảng giá</a></li>
+            <li><a href="dat-phong.html">Đặt phòng</a></li>
+          </ul>
+        </nav>
+        <a class="btn btn-cta" href="dat-phong.html">Đặt phòng</a>
+      </div>
+    </header>
+
+    <main class="container">
+      <h1>Đặt phòng</h1>
+      <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action cho form -->
+      <form class="booking-form" method="post" action="xac-nhan.html">
+        <p>
+          <label for="ho-ten">Họ tên</label>
+          <input
+            type="text"
+            id="ho-ten"
+            name="ho_ten"
+            required
+            maxlength="50"
+          />
+        </p>
+        <p>
+          <label for="">Số điện thoại</label>
+          <!-- HOAN_THIEN (Mục 4.3): điền for, viết ô dien_thoai -->
+          <input type="tel" id="" name="" required pattern 0[0-9]{9} />
+        </p>
+        <p>
+          <label for="ngay-nhan">Ngày nhận phòng</label>
+          <input type="date" id="ngay-nhan" name="ngay_nhan" required />
+        </p>
+        <p>
+          <label for="loai-phong">Loại phòng</label>
+          <select id="loai-phong" name="loai_phong" required>
+            <option value="">-- Chọn --</option>
+            <!-- HOAN_THIEN (Mục 4.3): điền for, thêm required cho select và 3 option -->
+            <option value="gac-may">Gác Mây</option>
+            <option value="doi-thong">Đồi Thông</option>
+            <option value="nha-">Nhà Gỗ gia đình</option>
+          </select>
+        </p>
+        <p>
+          <label for="so-dem">Số đêm</label>
+          <!-- HOAN_THIEN (Mục 4.3): điền for, viết ô so_dem -->
+          <input type="number" id="so_dem" minlength="1" maxlength="">
+        </p>
+        <p>
+          Số khách:
+          <input
+            type="radio"
+            id="so-khach-2"
+            name="so_khach"
+            value="2"
+            checked
+          />
+          <label for="so-khach-2">2</label>
+          <!-- HOAN_THIEN (Mục 4.3): radio 4, 6 -->
+          <input type="radio" id="so-khach-2">
+          <label for="so-khach-4">4</label>
+          <input type="radio" id="so-khach-4" value="4">
+          <label for="so-khach-6" >6</label>
+          <input type="radio" id="so-khach-6" value="6">
+        </p>
+        <p>
+          Dịch vụ:
+          <input
+            type="checkbox"
+            id="dich-vu-bua-sang"
+            name="dich_vu"
+            value="bua-sang"
+          />
+          <label for="dich-vu-bua-sang">Bữa sáng</label>
+          <input
+            type="checkbox"
+            id="dich-vu-don-san-bay"
+            name="dich_vu"
+            value="don-san-bay"
+          />
+          <label for="dich-vu-don-san-bay">Đón sân bay</label>
+        </p>
+        <p>
+          <label for="yeu-cau">Yêu cầu thêm</label>
+          <textarea id="yeu-cau" name="yeu_cau" rows="4" maxlength="250"></textarea>
+          <!-- HOAN_THIEN (Mục 4.3): điền for, thêm maxlength="250" cho textarea -->
+
+        </p>
+        <p>
+          <!-- HOAN_THIEN (Mục 4.3): nút gửi -->
+
+        </p>
+      </form>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-col">
+          <h3>Đồi Thông Homestay</h3>
+          <p>Đồi Thông Homestay – Đường Triệu Việt Vương, Đà Lạt</p>
+          <p>
+            <a
+              href="https://www.facebook.com/doithong.demo"
+              target="_blank"
+              rel="noopener"
+              >Facebook Đồi Thông Homestay</a
+            >
+          </p>
+        </div>
+        <div class="footer-col">
+          <h3>Bản tin</h3>
+          <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action, for, name -->
+          <form class="newsletter">
+            <label for="">Nhận ưu đãi qua email</label>
+            <input type="email" id="email-tin" placeholder="email@vidu.com" />
+            <button type="submit">Đăng ký</button>
+          </form>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
